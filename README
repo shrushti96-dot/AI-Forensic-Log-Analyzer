@@ -1,0 +1,114 @@
+# 🛡️ AI-Based Log Investigation & Cyber Threat Detection System
+
+![Python](https://img.shields.io/badge/Python-3.9-blue?logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit)
+![Machine Learning](https://img.shields.io/badge/AI-IsolationForest-green)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
+
+## 🚀 Overview
+
+An AI-powered cybersecurity system that detects threats early by analyzing system logs in real time.
+
+Instead of relying on traditional rule-based systems, this project uses **behavior-based anomaly detection** and **local processing** to reduce false alerts and improve detection speed.
+
+---
+
+## 🎯 Key Highlights
+
+* 🔍 Real-time log monitoring
+* 🤖 AI-based anomaly detection
+* ⚡ Faster detection using local processing
+* 🔐 Tamper-proof logs using SHA-256
+* 📊 Interactive dashboard visualization
+* 🚫 Reduced false positives
+* 🧠 Detects unknown attacks
+
+---
+
+## 🧠 Tech Stack
+
+* 💻 Python
+* 📊 Pandas
+* 📈 Plotly
+* 🌐 Streamlit
+* 🤖 Scikit-learn (Isolation Forest)
+* 🖥️ Win32evtlog
+* 🔐 Hashlib
+
+---
+
+## 🏗️ System Workflow
+
+```text
+Logs → Preprocessing → AI Model → Risk Scoring → Alerts → Dashboard
+```
+
+---
+
+## 🤖 Algorithm
+
+**Isolation Forest**
+
+* Unsupervised learning
+* Detects anomalies (outliers)
+* Efficient for large-scale log data
+
+---
+
+## 📂 Project Structure
+
+```
+app.py              → Dashboard UI  
+pc_monitor.py       → Real-time log monitoring  
+train_ai.py         → Model training  
+smart_generator.py  → Generate logs  
+attacker_sim.py     → Attack simulation  
+live_monitor.py     → File monitoring  
+forensic_logs.json  → Log storage  
+```
+
+---
+
+## ▶️ How to Run
+
+```bash
+python smart_generator.py
+python train_ai.py
+python pc_monitor.py
+streamlit run app.py
+```
+
+---
+
+## 📊 Output
+
+* Real-time dashboard
+* Graphical insights
+* Suspicious activity detection
+* Log integrity verification
+
+---
+
+## 🎯 Advantages
+
+* Early threat detection
+* Low-cost solution
+* Reduced alert fatigue
+* Privacy-focused (local processing)
+
+---
+
+## 🚀 Future Scope
+
+* Automated response system
+* Mobile notifications
+* Integration with SIEM tools
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
