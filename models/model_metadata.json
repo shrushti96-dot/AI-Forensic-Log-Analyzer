@@ -1,0 +1,17 @@
+{
+  "algorithm": "IsolationForest (unsupervised)",
+  "feature_columns": [
+    "event_rarity",
+    "source_rarity",
+    "channel_code",
+    "event_id_norm",
+    "is_external_ip",
+    "is_high_risk_user",
+    "is_off_hours",
+    "ip_event_burst"
+  ],
+  "contamination": 0.08,
+  "training_samples": 1414,
+  "anomalies_flagged_in_fit": 113,
+  "trained_at": "2026-12-05T17:05:37Z"
+}

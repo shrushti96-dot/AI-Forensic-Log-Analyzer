@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Environment & Secrets
+.env
+*.local
+
+# Logs & Temp
+*.log.tmp
+.pytest_cache/
+.streamlit/*
+!.streamlit/config.toml
+
+# OS
+.DS_Store
+Thumbs.db

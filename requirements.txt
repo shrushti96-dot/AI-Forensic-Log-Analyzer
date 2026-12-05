@@ -1,7 +1,8 @@
-streamlit
-pandas
-plotly
-scikit-learn
-joblib
-watchdog
-pywin32
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+watchdog>=3.0.0
+pywin32>=306; sys_platform == "win32"
