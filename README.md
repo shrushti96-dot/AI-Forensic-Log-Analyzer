@@ -41,6 +41,10 @@ This project wraps every ingested log entry in a canonical SHA-256 hash envelope
 
 ## System Architecture
 
+<div align="center">
+  <img src="assets/architecture.png" alt="AI Forensic Log Analyzer Architecture" width="100%" />
+</div>
+
 ```mermaid
 flowchart LR
     Sources["Log Sources<br/>Windows Event Log / JSONL / Windows_2k.log / Upload"] --> Ingest["Unified Ingestion & Normalization<br/>(src/log_ingestion.py)"]
@@ -75,6 +79,7 @@ AI-Forensic-Log-Analyzer/
 ├── app.py                          # Interactive Streamlit Forensic SIEM dashboard
 ├── requirements.txt                # Python dependencies
 ├── .gitignore
+├── .github/workflows/ci.yml        # Automated Python 3.11/3.12 unit test CI
 ├── LICENSE                         # MIT License
 ├── src/
 │   ├── __init__.py
@@ -130,6 +135,7 @@ Open `http://localhost:8501` in your browser.
 
 ## Verified Scope & Limitations
 
+- **Benchmark Environment:** Verified on Windows 11 (AMD64), 8-core / 16-thread `AuthenticAMD` CPU, 15.4 GB RAM, Python 3.12.10, `scikit-learn 1.9.1`, `streamlit 1.67.0`.
 - **Unsupervised Anomaly Detection:** Because `forensic_logs.json` does not carry ground-truth attack/benign labels for supervised evaluation, no fabricated precision/recall accuracy percentages are claimed. Detection combines unsupervised `IsolationForest` outlier flags with deterministic security heuristics.
 - **Windows Event Log Capture:** Live `win32evtlog` capture requires Windows with `pywin32`, and reading the `Security` channel requires Administrator privileges. All other features (JSONL analysis, `Windows_2k.log` parsing, file upload, model training, dashboard) run cross-platform.
 
